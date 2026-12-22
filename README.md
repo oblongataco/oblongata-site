@@ -4,8 +4,10 @@ The Oblongata website.
 
 ## Files
 - `index.html` — the site
-- `tweaks-panel.jsx` — design tweaks panel (visible only when toggled)
-- `assets/` — team portraits
+- `404.html` — shown when a page is not found
+- `robots.txt`, `sitemap.xml` — for search engines
+- `assets/` — team portraits, icon and `share.png` (the picture shown when the link is shared)
+- `tweaks-panel.jsx` — old design panel, no longer used by the site
 
 ## Deploying
 Auto-deploys to Netlify on every push to `main`. No build step — Netlify just serves `index.html` directly.
